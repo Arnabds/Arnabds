@@ -12,7 +12,7 @@ Outside of code and math, I’ve taught calculus across several institutions—a
 - English(Fluent)
 
 ## Education
-- PhD, Mathematics | University of Pittsburgh (Sep 2020--Apr 2025(exp)) (GPA: 3.9 out of 4)					       		
+- PhD, Mathematics | University of Pittsburgh (Sep 2020--Apr 2026) (GPA: 3.9 out of 4)					       		
 - M.Sc, Mathematics	| Indian Institute of Science Education and Research Bhopal (May 2018)	 			        		
 
 ## Work Experience
@@ -28,6 +28,12 @@ Outside of code and math, I’ve taught calculus across several institutions—a
 
 
 ## Projects:
+### CRE and LGD Model at BNY
+> Bridging quantitative rigor with institutional financial risk modeling and AI-driven automation.  
+> **Skill set used:** Python, Statistical Modeling, Machine Learning, Risk Modeling
+
+Led the development, validation, and enhancement of wholesale and credit risk models within the Model Development team. Applied statistical analysis, machine learning, and scientific computing to build robust quantitative frameworks, and drove AI-driven automation across modeling workflows to improve efficiency and analytical accuracy.
+
 ### Can median house value be predicted based on population characteristics?
 [Poster Publication]([https://www.mdpi.com/1424-8220/22/8/3048](https://www.stat.cmu.edu/capstoneresearch/fall2022/600files/poster4.pdf))
 
